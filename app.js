@@ -1,7 +1,7 @@
 // LUXURIOUS X — Storefront
+const SUPABASE_URL = "https://foyjyoqqtpmhhviavyae.supabase.co";https:const SUPABASE_URL = "https://foyjyoqqtpmhhviavyae.supabase.co";
+const SUPABASE_ANON_KEY = "YOUR_ACTUAL_PUBLISHABLE_KEY";sb_publishable_aTYocVaUjitcXX6KAPyoXQ_4GK_7P6-
 
-const SUPABASE_URL = "PASTE_YOUR_SUPABASE_PROJECT_URL_HERE";const SUPABASE_URL = "https://foyjyoqqtpmhhviavyae.supabase.co";
-const SUPABASE_ANON_KEY = "PASTE_YOUR_SUPABASE_PUBLISHABLE_OR_ANON_KEY_HERE";sb_publishable_aTYocVaUjitcXX6KAPyoXQ_4GK_7P6-
 
 const money = value =>
   new Intl.NumberFormat("en-KE", {
