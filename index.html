@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101010">
+  <title>Luxurious X | Premium Shopping</title>
+  <meta name="description" content="Discover a curated collection of premium products at Luxurious X.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#" aria-label="Luxurious X home"><span class="brand-mark">LX</span><span>LUXURIOUS <b>X</b></span></a>
+    <nav aria-label="Main navigation">
+      <a href="#collections">Collections</a>
+      <a href="#about">Our standard</a>
+    </nav>
+    <button class="bag-button" id="bag-toggle" type="button">Bag <span id="bag-count">0</span></button>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow">THE ART OF EVERYDAY LUXURY</p>
+        <h1>Make room for<br><em>the exceptional.</em></h1>
+        <p class="hero-text">A considered collection of pieces chosen to elevate the everyday.</p>
+        <a class="gold-button" href="#collections">Explore the collection</a>
+      </div>
+      <div class="hero-art" role="img" aria-label="Elegant abstract gold and black luxury artwork">
+        <div class="hero-orbit"></div><div class="hero-monogram">X</div>
+      </div>
+    </section>
+
+    <section class="collection-section" id="collections">
+      <div class="section-heading">
+        <div><p class="eyebrow">DISCOVER LUXURIOUS X</p><h2>Shop the collection</h2></div>
+        <p class="muted">Curated finds. Considered details.</p>
+      </div>
+      <div class="toolbar">
+        <div class="category-list" id="category-list"><button class="category-chip active" data-category="all">All products</button></div>
+        <input id="search-input" type="search" placeholder="Search products…" aria-label="Search products">
+      </div>
+      <p class="notice" id="catalogue-status" role="status">Loading the collection…</p>
+      <div class="product-grid" id="product-grid"></div>
+    </section>
+
+    <section class="about-section" id="about">
+      <p class="eyebrow">THE LUXURIOUS X STANDARD</p>
+      <h2>Thoughtful finds.<br><em>Elevated living.</em></h2>
+      <p>We bring together products across style, technology and home, with an eye for quality and detail.</p>
+    </section>
+  </main>
+
+  <aside class="bag-panel" id="bag-panel" aria-label="Shopping bag" aria-hidden="true">
+    <div class="bag-heading"><h2>Your bag</h2><button id="bag-close" class="icon-button" aria-label="Close bag">×</button></div>
+    <div id="bag-items" class="bag-items"><p class="muted">Your bag is empty.</p></div>
+    <div class="bag-footer"><p id="bag-total">Total: KES 0</p><button class="gold-button full-width" id="checkout-button" type="button" disabled>Checkout coming soon</button><small>Checkout will be enabled after secure order and M-Pesa payment processing is set up.</small></div>
+  </aside>
+  <div class="page-shade" id="page-shade"></div>
+
+  <footer><a class="brand footer-brand" href="#"><span class="brand-mark">LX</span><span>LUXURIOUS <b>X</b></span></a><p>© <span id="year"></span> Luxurious X. All rights reserved.</p><p class="footer-note">Premium shopping, thoughtfully curated.</p></footer>
+</body>
+</html>
