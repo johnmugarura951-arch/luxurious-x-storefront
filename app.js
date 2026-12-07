@@ -1,6 +1,6 @@
 
 const SUPABASE_URL = "https://foyjyoqqtpmhhviavyae.supabase.co";
-const SUPABASE_ANON_KEY = "PASTE_YOUR_ACTUAL_PUBLISHABLE_KEY_HERE";sb_publishable_aTYocVaUjitcXX6KAPyoXQ_4GK_7P6-
+const SUPABASE_ANON_KEY = "sb_publishable_aTYocVaUjitcXX6KAPyoXQ_4GK_7P6-";
 
 const money = value =>
   new Intl.NumberFormat("en-KE", {
